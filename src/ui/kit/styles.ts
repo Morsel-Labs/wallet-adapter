@@ -82,7 +82,7 @@ const css = (): string => {
 .mw-head-l,.mw-head-r{display:flex}
 
 .mw-view{padding:0 16px 18px;outline:none}
-.mw-scroll{max-height:min(68vh,560px);overflow-y:auto;overscroll-behavior:contain;margin:0 -16px;padding:0 16px;scrollbar-width:thin}
+.mw-scroll{max-height:min(68vh,560px);overflow-y:auto;overscroll-behavior:contain;margin:-4px -16px;padding:4px 16px;scrollbar-width:thin}
 .mw-sub{margin:-6px 0 14px;text-align:center;font-size:13px;color:var(--mw-fg-3)}
 .mw-stagger{animation:mw-rise var(--mw-spring-ms) var(--mw-spring) both;animation-delay:calc(var(--i,0) * 24ms + 30ms)}
 @keyframes mw-rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
