@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+playground/www/app.js
+playground/www/app.js.map
+.tmp/
+playground/www/test.js
+playground/www/test.js.map

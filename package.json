@@ -1,0 +1,98 @@
+{
+  "name": "@morsel-wallet/adapter",
+  "version": "0.5.1",
+  "type": "module",
+  "description": "Connect wallets to a dApp on any SVM network: Solana, Fogo, X1, Sonic SVM, Solayer, Gorbagana, Cookie Chain and MorselSVM. React hooks, a ready connect widget, Morsel and every wallet your users have.",
+  "homepage": "https://connect.morselwallet.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Morsel-Labs/wallet-adapter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Morsel-Labs/wallet-adapter/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/fix-extensions.mjs",
+    "prepare": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "size": "node scripts/measure-bundle.mjs",
+    "playground": "node playground/serve.mjs"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./core": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    },
+    "./fogo": {
+      "types": "./dist/fogo/index.d.ts",
+      "import": "./dist/fogo/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "peerDependenciesMeta": {
+    "@fogo/sessions-sdk-react": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "peerDependencies": {
+    "@fogo/sessions-sdk-react": ">=0.1.17 <1",
+    "@solana/web3.js": "^1.87.6",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@solana/web3.js": "^1.87.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.25.12",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5"
+  },
+  "keywords": [
+    "wallet",
+    "wallet-adapter",
+    "connect-wallet",
+    "svm",
+    "solana",
+    "fogo",
+    "fogo-sessions",
+    "x1",
+    "sonic-svm",
+    "solayer",
+    "gorbagana",
+    "cookie-chain",
+    "morselsvm",
+    "morsel",
+    "wallet-standard",
+    "react",
+    "qr"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@wallet-standard/app": "^1.1.0",
+    "bs58": "^6.0.0",
+    "eventemitter3": "^5.0.1",
+    "tweetnacl": "^1.0.3"
+  }
+}
